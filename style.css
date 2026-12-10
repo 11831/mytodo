@@ -1,0 +1,79 @@
+
+/* ページ全体の背景 */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #fffacd;
+  color: black;
+}
+
+.app { max-width: 650px; }
+
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.app-icon {
+  width: 32px;
+  height: 32px;
+}
+
+h1 { font-size: 24px; }
+h2 { font-size: 18px; margin-bottom: 4px; }
+
+/* 各エリアの枠線 */
+.todo-form,
+.todo-section,
+.completed-section {
+  border: 1px solid black;
+  padding: 12px;
+  border-radius: 8px;
+  background: white;
+}
+
+/* やること入力欄 */
+.todo-form {
+  margin: 20px 0;
+}
+
+.todo-form label {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.form-row {
+  display: flex;
+  gap: 4px;
+}
+
+/* 入力欄のデザイン */
+.form-row input {
+  width: 230px;
+  max-width: 65%;
+  border-radius: 12px;
+  border: 1px solid black;
+  outline: none;
+}
+
+/* 一覧と完了したもの */
+.section-heading { margin-top: 8px; }
+.completed-section { margin-top: 24px; }
+
+.todo-list { padding-left: 22px; }
+.todo-item { margin: 10px 0; }
+
+.todo-text {
+  display: inline-block;
+  vertical-align: middle;
+  max-width: 72%;
+  overflow-wrap: anywhere;
+}
+
+.delete-button { margin-left: 8px; }
+
+footer {
+  margin-top: 32px;
+  font-size: 12px;
+}
